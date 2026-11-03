@@ -4,18 +4,24 @@ This site builds to a static **`out/`** folder — works on any free host.
 
 ## 1. Vercel (easiest — recommended)
 
-1. Push this folder to GitHub.
-2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import your repo (`Rasheed-Shaik-portfolio`).
-3. Click **Deploy** (settings are auto-detected).
-4. You get a live URL like `rasheed-portfolio.vercel.app`.
+1. Push this folder to GitHub: `git push`
+2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import `Rasheed-Shaik-portfolio`.
+3. In **Build and Output Settings**:
+   - **Framework Preset**: `Next.js`
+   - **Build Command**: Default (`next build`) — toggle OFF
+   - **Output Directory**: Default (`.next`) — **toggle OFF (Do NOT set to `out`)**
+4. Click **Deploy**.
+5. You get a live URL like `rasheed-portfolio.vercel.app`.
 
-No environment variables needed for Vercel.
+> **Note on "routes-manifest.json couldn't be found" error:**
+> If you see this error on Vercel, it means the **Output Directory** setting in your Vercel Dashboard was overridden to `out`.
+> **Fix:** Go to **Project Settings** → **General** → **Build & Development Settings**, turn **OFF** the "Output Directory" toggle, click **Save**, and **Redeploy**.
 
 ---
 
 ## 2. Netlify
 
-1. Push to GitHub.
+1. Push to GitHub: `git push`
 2. [app.netlify.com](https://app.netlify.com) → **Add new site** → **Import from Git**.
 3. Build settings are read from `netlify.toml` automatically (`npm run build`, publish directory: `out`).
 4. Click **Deploy**.
