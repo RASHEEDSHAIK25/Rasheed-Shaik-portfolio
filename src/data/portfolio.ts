@@ -18,12 +18,12 @@ export const profile: ProfileBase = {
   image: "/profile.png",
 };
 
-/** Shown in hero typing animation — tech-forward focus */
+/** Shown in hero typing animation — tech-forward focus for fresher / recent graduate */
 export const heroTechLines = [
+  "Recent B.E. Data Science Graduate · GPA 8.0",
   "Enterprise RAG · FAISS Vector Search · MMR",
-  "Deep Learning · YOLOv8 · Computer Vision",
   "High-Recall ML Pipelines · XGBoost · Streamlit",
-  "Always shipping with modern AI dev tools",
+  "Fresher & Immediate Joiner for Full-Time Roles",
 ];
 
 /** What you're actively leveling up and shipping */
@@ -98,22 +98,22 @@ export const aiDevTools = [
 export const resumes: ResumeOption[] = [
   {
     id: "data-analyst",
-    label: "Data Analyst",
+    label: "Data Analyst (Fresher)",
     description: "SQL, Power BI, dashboards & business insights",
     path: "/resume-data-analyst.pdf",
     roles: ["data-science", "data-analyst"],
   },
   {
     id: "full",
-    label: "Data Science (Full)",
-    description: "ML projects, NLP, computer vision & cloud",
+    label: "Data Science (Graduate)",
+    description: "ML pipelines, RAG, NLP & end-to-end AI systems",
     path: "/resume-full.pdf",
     roles: ["data-science", "ai-ml"],
   },
   {
     id: "ml-engineer",
-    label: "AI / ML Engineer",
-    description: "Deep learning, agents, MLOps & deployment",
+    label: "Junior AI/ML Engineer",
+    description: "Deep learning, vector search, computer vision & MLOps",
     path: "/resume-full.pdf",
     roles: ["ai-ml"],
   },
@@ -122,27 +122,27 @@ export const resumes: ResumeOption[] = [
 export const careerRoles: CareerRoleConfig[] = [
   {
     id: "data-science",
-    label: "Data Science Student",
-    shortLabel: "DS Student",
-    title: "Data Science Student & Tech Builder",
+    label: "Data Science Graduate",
+    shortLabel: "DS Graduate",
+    title: "Recent Data Science Graduate",
     tagline:
-      "Final-year engineer shipping production AI & ML — enterprise RAG, high-recall XGBoost pipelines, and edge computer vision.",
-    bio: "I'm not just studying Data Science (GPA 8.0) — I build and ship real-world systems: dense vector RAG with FAISS, 85%+ recall churn prediction models, and edge-AI vision with YOLOv8 & MediaPipe. I experiment daily with modern AI dev tools and turn learnings into production repos recruiters can demo live.",
-    badge: "Tech Builder · RAG · ML Pipelines · Edge Vision",
-    statusCard: "Building daily · Production ML & RAG",
-    aboutTitle: "Growing from data to intelligence",
+      "Recent B.E. Data Science graduate (GPA 8.0) & immediate joiner — building & shipping production AI/ML, enterprise RAG, high-recall XGBoost pipelines, and edge computer vision.",
+    bio: "Recent B.E. Data Science graduate (GPA 8.0) with real-world internship experience and shipped production builds. Hands-on with dense vector RAG (FAISS + SentenceTransformers), high-recall churn prediction models (85.8% recall), and edge-AI vision (YOLOv8 + MediaPipe). Ready for immediate full-time employment as an entry-level Data Scientist, Machine Learning Engineer, or Analytics Associate.",
+    badge: "Recent Graduate · Immediate Joiner · GPA 8.0",
+    statusCard: "Recent Graduate · Ready to Join",
+    aboutTitle: "From academic rigor to production systems",
     aboutSubtitle:
-      "Diploma in EEE → B.E. Data Science — learning the full stack of analytics and ML.",
+      "Diploma in EEE (8.70 GPA) → B.E. Data Science (8.00 GPA) — equipped with full-stack analytics and AI.",
     projectsTitle: "Production ML, RAG & Analytics Systems",
     projectsSubtitle:
-      "Classroom rigor meets real-world engineering — measurable metrics and working code.",
+      "Academic excellence backed by real-world engineering — measurable metrics and working repositories.",
     contactSubtitle:
-      "Open to internships and graduate roles in data science & analytics.",
+      "Available for immediate full-time hire: Entry-Level Data Scientist, AI/ML Associate, or Analytics Engineer roles.",
     primaryResumeId: "full",
     stats: [
       { label: "GPA", value: "8.0" },
-      { label: "AI Stack", value: "RAG·DL" },
-      { label: "ML Recall", value: "85.8%" },
+      { label: "Status", value: "Graduate" },
+      { label: "Notice", value: "Immediate" },
     ],
     featuredProjectSlugs: [
       "rag-ai-chatbot",
@@ -155,27 +155,27 @@ export const careerRoles: CareerRoleConfig[] = [
   },
   {
     id: "data-analyst",
-    label: "Data Analyst",
-    shortLabel: "Analyst",
-    title: "Data Analyst",
+    label: "Data Analyst (Fresher)",
+    shortLabel: "Data Analyst",
+    title: "Entry-Level Data Analyst",
     tagline:
-      "I transform raw business datasets into high-recall ML pipelines, KPI dashboards, and data solutions driving 15–20% efficiency gains.",
-    bio: "Data Analyst Intern at Elevate Labs with hands-on Power BI, SQL, and predictive churn modeling with 85.8% recall. I translate business questions into quantifiable KPIs, clean messy datasets, and deliver executive-ready insights.",
-    badge: "Elevate Labs Intern · Power BI, SQL & Predictive ML",
-    statusCard: "Data Analyst Intern · Elevate Labs",
-    aboutTitle: "Analytics that executives act on",
+      "Recent graduate & former Data Analyst Intern at Elevate Labs — delivering high-recall ML pipelines, automated reporting, and Power BI dashboards with 15–20% efficiency gains.",
+    bio: "Data Analyst Fresher with hands-on internship experience at Elevate Labs. Proficient in SQL, Power BI, Python, and predictive ML (85.8% recall churn modeling). Skilled in translating business questions into clear KPIs, automated dashboards, and executive-ready decision support.",
+    badge: "Elevate Labs Alumni · Recent Graduate",
+    statusCard: "Data Analyst Fresher · Immediate Joiner",
+    aboutTitle: "Analytics that drive business decisions",
     aboutSubtitle:
-      "From data collection to presentation — focused on speed, clarity, and business impact.",
-    projectsTitle: "Analytics, BI & Decision Systems",
+      "From ETL pipelines and database queries to presentation — focused on speed, clarity, and business impact.",
+    projectsTitle: "Analytics, BI & Retention ML",
     projectsSubtitle:
       "Dashboards, SQL deep-dives, and retention ML models from internship and real builds.",
     contactSubtitle:
-      "Seeking Data Analyst, BI Analyst, and reporting roles.",
+      "Seeking Entry-Level Data Analyst, Junior BI Analyst, or Business Analytics roles.",
     primaryResumeId: "data-analyst",
     stats: [
       { label: "Efficiency", value: "+20%" },
       { label: "Churn Recall", value: "85.8%" },
-      { label: "Reports", value: "15+" },
+      { label: "Notice", value: "Immediate" },
     ],
     featuredProjectSlugs: [
       "customer-churn-prediction",
@@ -187,27 +187,27 @@ export const careerRoles: CareerRoleConfig[] = [
   },
   {
     id: "ai-ml",
-    label: "AI / ML Engineer",
-    shortLabel: "AI/ML",
-    title: "AI / ML Engineer",
+    label: "Junior AI / ML Engineer",
+    shortLabel: "AI/ML Engineer",
+    title: "Junior AI / ML Engineer",
     tagline:
-      "Enterprise RAG, edge computer vision, and high-recall ML pipelines — built for low latency, zero hallucinations, and measurable impact.",
-    bio: "Hands-on with FAISS vector search, MMR reranking, YOLOv8/MediaPipe edge vision, and FastAPI/Streamlit deployments. Proven GDG award winner building end-to-end systems from model training and threshold tuning to real-time inference.",
-    badge: "RAG · YOLOv8 · XGBoost · FastAPI",
-    statusCard: "Stack: FAISS → XGBoost → YOLOv8 → Streamlit",
-    aboutTitle: "Engineering intelligence at scale",
+      "Recent graduate with production RAG, edge computer vision, and high-recall ML pipelines — built for low latency, zero hallucinations, and measurable impact.",
+    bio: "Fresher AI/ML Engineer with proven end-to-end project implementations: FAISS dense vector search, MMR reranking, YOLOv8/MediaPipe edge vision, and FastAPI/Streamlit deployments. Recognized by Google Developer Groups (Code Vipassana Award) for building scalable agentic systems.",
+    badge: "Junior AI/ML Engineer · GDG Award Winner",
+    statusCard: "Available for Immediate Full-Time Hire",
+    aboutTitle: "Engineering intelligence from day one",
     aboutSubtitle:
-      "From vector databases & computer vision to serverless agents — deploying models recruiters can demo live.",
+      "Bridging modern AI research with production deployments — vector retrieval, ML pipelines, and computer vision.",
     projectsTitle: "Deployed ML, RAG & Edge Vision Systems",
     projectsSubtitle:
       "Dense vector search, XGBoost recall tuning, YOLOv8 pose detection, and agentic workflows.",
     contactSubtitle:
-      "Open to ML Engineer, AI Engineer, and MLOps internships & roles.",
+      "Open to Junior AI/ML Engineer, Associate Machine Learning Engineer, and MLOps roles.",
     primaryResumeId: "ml-engineer",
     stats: [
       { label: "ML Accuracy", value: "96%+" },
       { label: "Vector Search", value: "<50ms" },
-      { label: "Vision", value: "YOLO+Pose" },
+      { label: "Notice", value: "Immediate" },
     ],
     featuredProjectSlugs: [
       "rag-ai-chatbot",
@@ -223,45 +223,45 @@ export const careerRoles: CareerRoleConfig[] = [
 export const careerJourney = [
   {
     year: "2021",
-    title: "Diploma · EEE",
-    detail: "Mother Teresa Institute — foundation in engineering",
+    title: "Diploma · EEE (8.70 GPA)",
+    detail: "Mother Teresa Institute — strong mathematical & engineering foundation",
   },
   {
     year: "2023",
-    title: "B.E. Data Science",
-    detail: "Sri Indu Institute — specialization begins",
+    title: "B.E. Data Science (8.00 GPA)",
+    detail: "Sri Indu Institute — graduated with core specialization in Data Science & Machine Learning",
   },
   {
     year: "2025",
     title: "Data Analyst Intern",
-    detail: "Elevate Labs — real business analytics & dashboards",
+    detail: "Elevate Labs — delivered 15+ stakeholder reports, Power BI dashboards & automated workflows",
   },
   {
     year: "Now",
-    title: "Enterprise RAG & High-Recall ML Systems",
-    detail: "FAISS dense vector search, XGBoost 85.8% recall pipelines & YOLOv8 edge vision",
+    title: "Recent Graduate · Full-Stack AI/ML Builder",
+    detail: "Shipped enterprise RAG with FAISS, 85.8% recall churn ML pipeline & YOLOv8 edge vision",
   },
   {
-    year: "Next",
-    title: "Databricks · Lakehouse · Distributed ML",
-    detail: "Lakehouse architecture, PySpark pipelines & scalable cloud ML serving",
+    year: "Target",
+    title: "Full-Time Roles · Immediate Joiner",
+    detail: "Ready to contribute immediately as an Entry-Level Data Scientist, Data Analyst, or AI/ML Engineer",
   },
 ];
 
 export const education = [
   {
     school: "Sri Indu Institute of Engineering and Technology",
-    degree: "B.E. Data Science",
+    degree: "B.E. Data Science (Recent Graduate)",
     gpa: "8.00",
     location: "Hyderabad, India",
-    period: "Jun 2023 – Aug 2026",
+    period: "2023 – 2026",
   },
   {
     school: "Mother Teresa Institute of Science and Technology",
     degree: "Diploma, Electrical & Electronics Engineering",
     gpa: "8.70",
     location: "Sathupally, India",
-    period: "Jun 2021 – Aug 2023",
+    period: "2021 – 2023",
   },
 ];
 
@@ -273,19 +273,19 @@ export const experience = [
     highlights: [
       "Cut data collection and reporting time by 20% through streamlined procedures.",
       "Drove 15% productivity gains with process improvements and automation.",
-      "Building dashboards and insights for mental-fitness products used at scale.",
+      "Built dashboards and insights for mental-fitness products used at scale.",
       "Partnered with 3+ cross-functional teams on requirements and project scope.",
       "Delivered 15+ stakeholder reports with actionable recommendations.",
     ],
   },
   {
-    role: "Intern",
+    role: "Technology Intern",
     company: "Edunet Foundation (Microsoft · SAP · AICTE)",
     period: "Jan 2025 – Feb 2025",
     highlights: [
       "Completed virtual internship with Edunet in partnership with Microsoft, SAP, and AICTE.",
       "Worked on real-world technology projects with industry mentors.",
-      "Strengthened collaboration and program-based learning skills.",
+      "Strengthened collaboration, problem-solving, and practical machine learning skills.",
     ],
   },
 ];

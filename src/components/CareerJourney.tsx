@@ -18,8 +18,8 @@ export function CareerJourney() {
           <SectionHeading
             id="journey"
             label="Career path"
-            title="From student → analyst → AI/ML engineer"
-            subtitle="Switch roles above — this timeline updates to show where you are on the journey."
+            title="From foundation → internship → graduate & AI builder"
+            subtitle="Academic rigor, practical internship impact, and production AI projects — ready for full-time roles."
           />
         </ScrollReveal>
 
