@@ -3,9 +3,9 @@ import { Providers } from "@/components/Providers";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Shaik Rasheed Baba | Data Scientist & ML Developer",
+  title: "Shaik Rasheed Baba | Data Scientist & AI/ML Engineer",
   description:
-    "Portfolio of Shaik Rasheed Baba — Data Science student, Data Analyst, and AI/ML Engineer.",
+    "Portfolio of Shaik Rasheed Baba — Recent Data Science Graduate, Entry-Level Data Analyst, and Junior AI/ML Engineer.",
   keywords: [
     "Data Science",
     "Machine Learning",
@@ -13,13 +13,17 @@ export const metadata: Metadata = {
     "Python",
     "Power BI",
     "Streamlit",
+    "RAG",
+    "Computer Vision",
+    "Fresher",
+    "Recent Graduate",
     "Hyderabad",
   ],
   authors: [{ name: "Shaik Rasheed Baba" }],
   openGraph: {
     title: "Shaik Rasheed Baba | Portfolio",
     description:
-      "Switch between Data Science, Data Analyst, and AI/ML Engineer views.",
+      "Recent Data Science Graduate · Entry-Level Data Analyst · Junior AI/ML Engineer. Immediate joiner.",
     type: "website",
   },
 };
