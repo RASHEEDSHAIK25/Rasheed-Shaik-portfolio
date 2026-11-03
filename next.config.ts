@@ -1,14 +1,14 @@
 import type { NextConfig } from "next";
 
 /**
- * Static export — deploy `out/` folder to Vercel, Netlify, or GitHub Pages.
- * For GitHub Pages at username.github.io/REPO-NAME, set before build:
- *   NEXT_PUBLIC_BASE_PATH=/REPO-NAME
+ * On Vercel, Next.js handles routing and static optimization natively (output: 'export' not needed).
+ * When building for GitHub Pages or local static export, output is set to 'export'.
  */
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const isVercel = Boolean(process.env.VERCEL);
 
 const nextConfig: NextConfig = {
-  output: "export",
+  ...(isVercel ? {} : { output: "export" }),
   basePath: basePath || undefined,
   assetPrefix: basePath ? `${basePath}/` : undefined,
   trailingSlash: true,
