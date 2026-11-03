@@ -81,7 +81,8 @@ export type LinkedInHighlightType =
   | "hackathon"
   | "internship"
   | "certification"
-  | "learning";
+  | "learning"
+  | "project";
 
 export type TechFocusStatus = "building" | "learning" | "exploring";
 

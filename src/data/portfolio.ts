@@ -4,6 +4,7 @@ import type {
   Project,
   ProfileBase,
   ResumeOption,
+  LinkedInHighlight,
 } from "@/types/portfolio";
 
 export const profile: ProfileBase = {
@@ -19,49 +20,49 @@ export const profile: ProfileBase = {
 
 /** Shown in hero typing animation — tech-forward focus */
 export const heroTechLines = [
-  "Deep Learning · CNNs · Computer Vision",
-  "LLMs · RAG · Agentic AI pipelines",
-  "Databricks · Spark · Lakehouse (learning)",
+  "Enterprise RAG · FAISS Vector Search · MMR",
+  "Deep Learning · YOLOv8 · Computer Vision",
+  "High-Recall ML Pipelines · XGBoost · Streamlit",
   "Always shipping with modern AI dev tools",
 ];
 
-/** What you're actively leveling up — honest "learning soon" signals growth */
+/** What you're actively leveling up and shipping */
 export const techFocusAreas = [
   {
-    id: "deep-learning",
-    name: "Deep Learning",
+    id: "rag",
+    name: "RAG & Vector Search",
     description:
-      "CNNs, transfer learning (VGG16/ResNet), medical imaging & real-time vision with TensorFlow.",
+      "Dense embeddings, FAISS IndexFlatIP, MMR reranking & grounded Q&A over enterprise docs.",
     status: "building" as const,
-    progress: 78,
+    progress: 92,
+    icon: "🔍",
+  },
+  {
+    id: "deep-learning",
+    name: "Deep Learning & Vision",
+    description:
+      "CNNs, transfer learning (VGG16/ResNet), YOLOv8 real-time person tracking & MediaPipe pose.",
+    status: "building" as const,
+    progress: 88,
     icon: "🧠",
+  },
+  {
+    id: "mlops",
+    name: "ML Pipelines & Dashboards",
+    description:
+      "XGBoost recall optimization (85.8%), threshold tuning, ROI simulation & Streamlit apps.",
+    status: "building" as const,
+    progress: 85,
+    icon: "🚀",
   },
   {
     id: "llm",
     name: "LLMs & Gen AI",
     description:
-      "Large language models, prompt design, and production apps via FastAPI + cloud (GCP).",
+      "Multi-provider LLM integrations (Gemini, Claude, OpenAI), prompt design, and production FastAPI/Streamlit systems.",
     status: "building" as const,
-    progress: 72,
+    progress: 82,
     icon: "✨",
-  },
-  {
-    id: "rag",
-    name: "RAG & Vector Search",
-    description:
-      "Retrieval-augmented generation, embeddings, and grounding LLMs on real data — next build target.",
-    status: "learning" as const,
-    progress: 48,
-    icon: "🔍",
-  },
-  {
-    id: "databricks",
-    name: "Databricks & Spark",
-    description:
-      "Lakehouse, PySpark, and MLflow — actively studying for hands-on experience soon.",
-    status: "learning" as const,
-    progress: 35,
-    icon: "🧱",
   },
   {
     id: "agentic",
@@ -69,17 +70,17 @@ export const techFocusAreas = [
     description:
       "Multi-step agents, tool use, Telegram/FastAPI workflows — GDG award-winning project experience.",
     status: "building" as const,
-    progress: 70,
+    progress: 75,
     icon: "🤖",
   },
   {
-    id: "mlops",
-    name: "MLOps & Deployment",
+    id: "databricks",
+    name: "Databricks & Spark",
     description:
-      "Streamlit, serverless GCP, model serving — taking models from notebook to demo URL.",
-    status: "exploring" as const,
-    progress: 55,
-    icon: "🚀",
+      "Lakehouse, PySpark, and MLflow — actively studying for scalable big data ML workflows.",
+    status: "learning" as const,
+    progress: 42,
+    icon: "🧱",
   },
 ];
 
@@ -90,7 +91,7 @@ export const aiDevTools = [
   { name: "Streamlit", category: "ML demos" },
   { name: "Hugging Face", category: "Models & NLP" },
   { name: "Kaggle", category: "Practice & datasets" },
-  { name: "v0 / AI UI tools", category: "Rapid prototypes" },
+  { name: "FAISS", category: "Vector search" },
   { name: "Colab & Jupyter", category: "Experimentation" },
 ];
 
@@ -125,28 +126,30 @@ export const careerRoles: CareerRoleConfig[] = [
     shortLabel: "DS Student",
     title: "Data Science Student & Tech Builder",
     tagline:
-      "Final-year engineer obsessed with new AI — deep learning, LLMs, RAG, and Databricks — while shipping real projects today.",
-    bio: "I'm not just studying Data Science (GPA 8.0) — I'm actively exploring cutting-edge stacks: deep learning, LLMs, RAG pipelines, and Databricks/Spark for lakehouse ML. I experiment with modern AI dev tools daily and turn learnings into GitHub projects recruiters can open.",
-    badge: "Tech learner · DL · LLM · RAG · Databricks next",
-    statusCard: "Exploring AI tools · Building daily",
+      "Final-year engineer shipping production AI & ML — enterprise RAG, high-recall XGBoost pipelines, and edge computer vision.",
+    bio: "I'm not just studying Data Science (GPA 8.0) — I build and ship real-world systems: dense vector RAG with FAISS, 85%+ recall churn prediction models, and edge-AI vision with YOLOv8 & MediaPipe. I experiment daily with modern AI dev tools and turn learnings into production repos recruiters can demo live.",
+    badge: "Tech Builder · RAG · ML Pipelines · Edge Vision",
+    statusCard: "Building daily · Production ML & RAG",
     aboutTitle: "Growing from data to intelligence",
     aboutSubtitle:
       "Diploma in EEE → B.E. Data Science — learning the full stack of analytics and ML.",
-    projectsTitle: "Student projects with real metrics",
+    projectsTitle: "Production ML, RAG & Analytics Systems",
     projectsSubtitle:
-      "Classroom rigor meets internship experience — measurable outcomes recruiters trust.",
+      "Classroom rigor meets real-world engineering — measurable metrics and working code.",
     contactSubtitle:
       "Open to internships and graduate roles in data science & analytics.",
     primaryResumeId: "full",
     stats: [
       { label: "GPA", value: "8.0" },
-      { label: "AI stack", value: "DL·LLM" },
-      { label: "Learning", value: "RAG" },
+      { label: "AI Stack", value: "RAG·DL" },
+      { label: "ML Recall", value: "85.8%" },
     ],
     featuredProjectSlugs: [
-      "sms-spam",
-      "sales-dashboard",
-      "sql-analysis",
+      "rag-ai-chatbot",
+      "customer-churn-prediction",
+      "safehome-guardian",
+      "resume-screening-nlp",
+      "zensync",
     ],
     accent: "cyan",
   },
@@ -156,28 +159,29 @@ export const careerRoles: CareerRoleConfig[] = [
     shortLabel: "Analyst",
     title: "Data Analyst",
     tagline:
-      "I streamline reporting, automate workflows, and deliver dashboards that drive 15–20% efficiency gains.",
-    bio: "Data Analyst Intern at Elevate Labs with hands-on Power BI, SQL, and stakeholder reporting. I translate business questions into KPIs, clean datasets, and executive-ready insights.",
-    badge: "Elevate Labs Intern · Power BI & SQL",
+      "I transform raw business datasets into high-recall ML pipelines, KPI dashboards, and data solutions driving 15–20% efficiency gains.",
+    bio: "Data Analyst Intern at Elevate Labs with hands-on Power BI, SQL, and predictive churn modeling with 85.8% recall. I translate business questions into quantifiable KPIs, clean messy datasets, and deliver executive-ready insights.",
+    badge: "Elevate Labs Intern · Power BI, SQL & Predictive ML",
     statusCard: "Data Analyst Intern · Elevate Labs",
     aboutTitle: "Analytics that executives act on",
     aboutSubtitle:
       "From data collection to presentation — focused on speed, clarity, and business impact.",
-    projectsTitle: "Analytics & BI in production",
+    projectsTitle: "Analytics, BI & Decision Systems",
     projectsSubtitle:
-      "Dashboards, SQL deep-dives, and reporting workflows from internship and projects.",
+      "Dashboards, SQL deep-dives, and retention ML models from internship and real builds.",
     contactSubtitle:
       "Seeking Data Analyst, BI Analyst, and reporting roles.",
     primaryResumeId: "data-analyst",
     stats: [
       { label: "Efficiency", value: "+20%" },
+      { label: "Churn Recall", value: "85.8%" },
       { label: "Reports", value: "15+" },
-      { label: "Teams", value: "3+" },
     ],
     featuredProjectSlugs: [
+      "customer-churn-prediction",
       "sales-dashboard",
+      "resume-screening-nlp",
       "sql-analysis",
-      "sms-spam",
     ],
     accent: "violet",
   },
@@ -185,31 +189,32 @@ export const careerRoles: CareerRoleConfig[] = [
     id: "ai-ml",
     label: "AI / ML Engineer",
     shortLabel: "AI/ML",
-    title: "AI / ML Engineer in the making",
+    title: "AI / ML Engineer",
     tagline:
-      "Deep learning in production today — leveling up on LLMs, RAG, and Databricks to build the next generation of data+AI systems.",
-    bio: "Hands-on with TensorFlow CNNs, agentic LLM workflows, and GCP deployments. Currently deepening RAG architectures and Databricks lakehouse skills — I learn fast, document on LinkedIn, and ship demos on Streamlit & FastAPI.",
-    badge: "DL · LLM · RAG · Databricks (learning)",
-    statusCard: "Stack: PyTorch/TF → LLM → Lakehouse",
+      "Enterprise RAG, edge computer vision, and high-recall ML pipelines — built for low latency, zero hallucinations, and measurable impact.",
+    bio: "Hands-on with FAISS vector search, MMR reranking, YOLOv8/MediaPipe edge vision, and FastAPI/Streamlit deployments. Proven GDG award winner building end-to-end systems from model training and threshold tuning to real-time inference.",
+    badge: "RAG · YOLOv8 · XGBoost · FastAPI",
+    statusCard: "Stack: FAISS → XGBoost → YOLOv8 → Streamlit",
     aboutTitle: "Engineering intelligence at scale",
     aboutSubtitle:
-      "From TensorFlow & Streamlit to serverless agents — deploying models recruiters can demo live.",
-    projectsTitle: "ML & AI systems deployed",
+      "From vector databases & computer vision to serverless agents — deploying models recruiters can demo live.",
+    projectsTitle: "Deployed ML, RAG & Edge Vision Systems",
     projectsSubtitle:
-      "Deep learning, NLP, agentic workflows, and interpretability — with accuracy and latency metrics.",
+      "Dense vector search, XGBoost recall tuning, YOLOv8 pose detection, and agentic workflows.",
     contactSubtitle:
       "Open to ML Engineer, AI Engineer, and MLOps internships & roles.",
     primaryResumeId: "ml-engineer",
     stats: [
       { label: "ML Accuracy", value: "96%+" },
-      { label: "Next up", value: "RAG" },
-      { label: "Soon", value: "Databricks" },
+      { label: "Vector Search", value: "<50ms" },
+      { label: "Vision", value: "YOLO+Pose" },
     ],
     featuredProjectSlugs: [
+      "rag-ai-chatbot",
+      "safehome-guardian",
+      "customer-churn-prediction",
+      "resume-screening-nlp",
       "zensync",
-      "breast-ultrasound",
-      "ai-sales-agent",
-      "sms-spam",
     ],
     accent: "amber",
   },
@@ -229,17 +234,17 @@ export const careerJourney = [
   {
     year: "2025",
     title: "Data Analyst Intern",
-    detail: "Elevate Labs — real business analytics",
+    detail: "Elevate Labs — real business analytics & dashboards",
   },
   {
     year: "Now",
-    title: "AI / ML & Agentic builds",
-    detail: "Deep learning, LLMs, Gen AI hackathons & cloud-native agents",
+    title: "Enterprise RAG & High-Recall ML Systems",
+    detail: "FAISS dense vector search, XGBoost 85.8% recall pipelines & YOLOv8 edge vision",
   },
   {
     year: "Next",
-    title: "Databricks · RAG · LLM depth",
-    detail: "Lakehouse experience, vector RAG apps & advanced MLOps — learning now, shipping soon",
+    title: "Databricks · Lakehouse · Distributed ML",
+    detail: "Lakehouse architecture, PySpark pipelines & scalable cloud ML serving",
   },
 ];
 
@@ -293,6 +298,7 @@ export const skillGroups = [
       "Pandas",
       "NumPy",
       "Scikit-learn",
+      "XGBoost",
       "TensorFlow",
       "Deep Learning",
       "NLTK",
@@ -302,13 +308,15 @@ export const skillGroups = [
   {
     label: "AI & Modern stack",
     skills: [
+      "Enterprise RAG",
+      "FAISS",
+      "SentenceTransformers",
       "LLMs",
-      "RAG",
       "Prompt Engineering",
-      "Agentic AI",
-      "Embeddings",
-      "NLP",
+      "MediaPipe",
+      "YOLOv8",
       "Computer Vision",
+      "Agentic AI",
     ],
   },
   {
@@ -318,13 +326,22 @@ export const skillGroups = [
       "Apache Spark",
       "MLflow",
       "Vector DBs",
-      "LangChain-style pipelines",
-      "MLOps",
+      "LangChain / LlamaIndex",
+      "MLOps CI/CD",
     ],
   },
   {
     label: "Tools & Viz",
-    skills: ["Power BI", "Tableau", "Excel", "MySQL", "SQLite", "Streamlit"],
+    skills: [
+      "Power BI",
+      "Streamlit",
+      "FastAPI",
+      "Flask",
+      "Tableau",
+      "Excel",
+      "MySQL",
+      "SQLite",
+    ],
   },
   {
     label: "Cloud & Platforms",
@@ -341,7 +358,9 @@ export const skillGroups = [
   {
     label: "Concepts",
     skills: [
-      "ETL",
+      "Vector Embeddings",
+      "Threshold Optimization",
+      "ETL Pipelines",
       "Data Cleaning",
       "KPI Tracking",
       "Dashboard Development",
@@ -351,6 +370,50 @@ export const skillGroups = [
 ];
 
 export const projects: Project[] = [
+  {
+    slug: "rag-ai-chatbot",
+    title: "Enterprise AI Chatbot with RAG",
+    description:
+      "Production RAG conversational system using FAISS dense vector indexing (IndexFlatIP), HuggingFace SentenceTransformers (384-d), and MMR diversity retrieval with 0% hallucinations and cited evidence.",
+    tech: ["Python", "FAISS", "SentenceTransformers", "RAG", "Streamlit", "Gemini API"],
+    metrics: "Sub-50ms search · 0% hallucination",
+    github: "https://github.com/RASHEEDSHAIK25",
+    featured: true,
+    roles: ["data-science", "ai-ml"],
+  },
+  {
+    slug: "customer-churn-prediction",
+    title: "Customer Churn Prediction Pipeline",
+    description:
+      "End-to-end ML pipeline with domain feature engineering, class-balanced XGBoost tuned for 85.8% recall (0.35 threshold), and an interactive Streamlit stakeholder dashboard with what-if simulations.",
+    tech: ["Python", "XGBoost", "Scikit-learn", "Streamlit", "Pandas"],
+    metrics: "85.8% recall · 0.841 AUC",
+    github: "https://github.com/RASHEEDSHAIK25/Chrun-Consumer-Prediction",
+    featured: true,
+    roles: ["data-science", "data-analyst", "ai-ml"],
+  },
+  {
+    slug: "safehome-guardian",
+    title: "SafeHome Guardian — Edge AI Vision",
+    description:
+      "Edge-AI continuous monitoring system fusing YOLOv8 person detection, MediaPipe 33-landmark pose kinematics, multi-frame immobility confirmation, and FastAPI SSE streaming dashboard.",
+    tech: ["Python", "YOLOv8", "MediaPipe", "Computer Vision", "FastAPI"],
+    metrics: "Real-time Edge AI · Multi-frame verification",
+    github: "https://github.com/RASHEEDSHAIK25/EdgeAI-for-Indian-Smart-Cities",
+    featured: true,
+    roles: ["data-science", "ai-ml"],
+  },
+  {
+    slug: "resume-screening-nlp",
+    title: "NLP Resume Screening & Candidate Ranker",
+    description:
+      "Multi-format resume parser (PDF/DOCX) paired with TF-IDF cosine similarity and a 50+ technical skill taxonomy gap analyzer. Flask dashboard reducing initial manual screening time by ~60%.",
+    tech: ["Python", "NLP", "TF-IDF", "Scikit-learn", "Flask", "PyPDF"],
+    metrics: "60% time saved · 50+ skill taxonomy",
+    github: "https://github.com/RASHEEDSHAIK25/Resume-screening-and-Ranking-System",
+    featured: true,
+    roles: ["data-science", "data-analyst", "ai-ml"],
+  },
   {
     slug: "zensync",
     title: "ZenSync — Facial Expression AI",
@@ -369,7 +432,7 @@ export const projects: Project[] = [
       "NLTK preprocessing + TF-IDF on 5,572 UCI messages. Logistic Regression at 96.59% accuracy with production Streamlit deployment.",
     tech: ["Python", "NLTK", "Scikit-learn", "Streamlit"],
     metrics: "96.59% accuracy",
-    github: "https://github.com/RASHEEDSHAIK25",
+    github: "https://github.com/RASHEEDSHAIK25/spam-classifier",
     featured: true,
     roles: ["data-science", "data-analyst", "ai-ml"],
   },
@@ -380,7 +443,7 @@ export const projects: Project[] = [
       "Transfer learning with VGG16 & ResNet50 on BUSI dataset. Grad-CAM interpretability and interactive Streamlit model comparison.",
     tech: ["TensorFlow", "CNN", "Grad-CAM", "Streamlit"],
     metrics: "3-class CNN",
-    github: "https://github.com/RASHEEDSHAIK25",
+    github: "https://github.com/RASHEEDSHAIK25/Mammogram_Abnormal-detection-System",
     featured: true,
     roles: ["data-science", "ai-ml"],
   },
@@ -392,7 +455,7 @@ export const projects: Project[] = [
     tech: ["FastAPI", "LLM", "SQLite", "Telegram"],
     metrics: "Agentic pipeline",
     github: "https://github.com/RASHEEDSHAIK25/AI-Sales-Automation-Agent",
-    featured: true,
+    featured: false,
     roles: ["ai-ml"],
   },
   {
@@ -545,7 +608,47 @@ export const certificates = [
   },
 ];
 
-export const linkedInHighlights = [
+export const linkedInHighlights: LinkedInHighlight[] = [
+  {
+    id: "enterprise-rag-launch",
+    title: "Shipped: Enterprise AI Chatbot with Dense RAG & FAISS",
+    excerpt:
+      "Built an end-to-end RAG architecture using FAISS dense vector indexing (IndexFlatIP), 384-d sentence embeddings, and MMR diversity reranking. Delivers sub-50ms search with 0% hallucinations over enterprise technical handbooks.",
+    date: "Oct 2026",
+    type: "project" as const,
+    linkedinUrl: profile.linkedin,
+    tags: ["RAG", "FAISS", "GenAI", "SentenceTransformers", "Streamlit", "Python"],
+  },
+  {
+    id: "churn-prediction-launch",
+    title: "High-Recall ML in Production: Customer Churn Pipeline",
+    excerpt:
+      "In subscription businesses, missed churners cost $1,200+ in CLV. Engineered an end-to-end XGBoost pipeline with domain feature engineering, tuning decision thresholds to 0.35 to catch 85.8% of churners with an interactive Streamlit stakeholder dashboard.",
+    date: "Oct 2026",
+    type: "project" as const,
+    linkedinUrl: profile.linkedin,
+    tags: ["MachineLearning", "XGBoost", "DataAnalytics", "Streamlit", "BusinessImpact"],
+  },
+  {
+    id: "resume-ranker-launch",
+    title: "NLP Resume Screening & Candidate Ranking System",
+    excerpt:
+      "Engineered an automated talent screening pipeline parsing PDF/DOCX resumes and scoring candidates against job descriptions via TF-IDF cosine similarity and a 50+ competency taxonomy, reducing manual screening time by ~60%.",
+    date: "Oct 2026",
+    type: "project" as const,
+    linkedinUrl: profile.linkedin,
+    tags: ["NLP", "ResumeParsing", "ScikitLearn", "Flask", "TalentTech"],
+  },
+  {
+    id: "safehome-guardian-vision",
+    title: "SafeHome Guardian: Edge-AI Fall Detection & Monitoring",
+    excerpt:
+      "Developed an Edge-AI continuous monitoring system combining YOLOv8 person detection with MediaPipe 33-landmark kinematic pose analysis and multi-frame immobility verification to detect falls instantly while preserving resident privacy.",
+    date: "Oct 2026",
+    type: "project" as const,
+    linkedinUrl: profile.linkedin,
+    tags: ["ComputerVision", "YOLOv8", "MediaPipe", "EdgeAI", "FastAPI"],
+  },
   {
     id: "elevate-labs-join",
     title: "Joined Elevate Labs as Data Analyst Intern",
@@ -568,6 +671,16 @@ export const linkedInHighlights = [
     tags: ["Google Cloud", "Gen AI", "Hackathon", "Hack2Skill"],
   },
   {
+    id: "gdg-vipassana",
+    title: "Code Vipassana Season 9 — Exceptional Performance",
+    excerpt:
+      "Recognized at Google Developer Groups Cloud Kochi for outstanding work on agentic applications using Google Cloud, serverless architecture, and open-source integrations.",
+    date: "2025",
+    type: "certification" as const,
+    linkedinUrl: profile.linkedin,
+    tags: ["GDG", "Google Cloud", "Agentic AI", "Award"],
+  },
+  {
     id: "edunet-complete",
     title: "Completed Edunet Internship (Microsoft · SAP · AICTE)",
     excerpt:
@@ -587,16 +700,6 @@ export const linkedInHighlights = [
     linkedinUrl:
       "https://www.linkedin.com/posts/sk-rasheed-baba-72067a253_ive-been-participating-in-the-infosys-springboard-activity-7383090361918930945--01l",
     tags: ["Infosys Springboard", "Data Analytics", "Learning"],
-  },
-  {
-    id: "gdg-vipassana",
-    title: "Code Vipassana Season 9 — Exceptional Performance",
-    excerpt:
-      "Recognized at Google Developer Groups Cloud Kochi for outstanding work on agentic applications using Google Cloud, serverless architecture, and open-source integrations.",
-    date: "2025",
-    type: "certification" as const,
-    linkedinUrl: profile.linkedin,
-    tags: ["GDG", "Google Cloud", "Agentic AI", "Award"],
   },
   {
     id: "forage-accenture",

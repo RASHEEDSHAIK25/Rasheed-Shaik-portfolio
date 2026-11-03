@@ -9,6 +9,11 @@ const typeConfig: Record<
   LinkedInHighlightType,
   { icon: string; color: string; label: string }
 > = {
+  project: {
+    icon: "⚡",
+    color: "border-emerald-500/30 bg-emerald-500/10 text-emerald-300",
+    label: "Project Launch",
+  },
   hackathon: {
     icon: "🚀",
     color: "border-fuchsia-500/30 bg-fuchsia-500/10 text-fuchsia-300",
@@ -92,7 +97,7 @@ export function LinkedInHighlights() {
             id="highlights"
             label="LinkedIn highlights"
             title="What I've shared & achieved"
-            subtitle="Internships, hackathons, and learning milestones from LinkedIn."
+            subtitle="Project launches, internships, hackathons, and learning milestones from LinkedIn."
           />
         </ScrollReveal>
 
