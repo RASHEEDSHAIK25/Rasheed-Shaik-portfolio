@@ -30,24 +30,24 @@ export const heroTechLines = [
 export const resumes: ResumeOption[] = [
   {
     id: "data-analyst",
-    label: "Data Analyst Resume",
-    description: "SQL, Power BI, dashboards & business insights",
-    path: "/resume-data-analyst.pdf",
-    roles: ["data-science", "data-analyst"],
+    label: "Data Science & Analytics",
+    description: "ML pipelines, analytics, SQL, Power BI & dashboards",
+    path: "/resume-data-science.pdf",
+    roles: ["data-science", "data-analyst", "ai-ml"],
   },
   {
     id: "full",
-    label: "Data Science Resume",
-    description: "ML pipelines, RAG, NLP & AI systems",
-    path: "/resume-full.pdf",
-    roles: ["data-science", "ai-ml"],
+    label: "Data Engineer",
+    description: "ETL, PySpark, data pipelines & data modeling",
+    path: "/resume-data-engineer.pdf",
+    roles: ["data-science", "data-analyst", "ai-ml"],
   },
   {
     id: "ml-engineer",
-    label: "AI / ML Engineer Resume",
-    description: "Deep learning, vector search, computer vision",
-    path: "/resume-full.pdf",
-    roles: ["ai-ml"],
+    label: "AI / ML & GenAI Engineer",
+    description: "LLMs, RAG, deep learning, computer vision & MLOps",
+    path: "/resume-ai-ml.pdf",
+    roles: ["data-science", "data-analyst", "ai-ml"],
   },
 ];
 
