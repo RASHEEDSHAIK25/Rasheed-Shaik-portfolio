@@ -14,7 +14,7 @@ export const profile: ProfileBase = {
   phone: "+91 9346761582",
   location: "Hyderabad, India",
   github: "https://github.com/RASHEEDSHAIK25",
-  linkedin: "https://www.linkedin.com/in/sk-rasheed-baba-72067a253",
+  linkedin: "https://www.linkedin.com/in/rasheed-baba-shaik-72067a253/",
   image: "/profile.png",
 };
 
@@ -381,7 +381,7 @@ export const projects: Project[] = [
       "Built a RAG pipeline that embeds documents into a FAISS index, retrieves semantically similar chunks with MMR reranking, and feeds them as grounded context to an LLM — producing cited, document-backed answers.",
     tech: ["Python", "FAISS", "SentenceTransformers", "RAG", "Streamlit", "Gemini API"],
     metrics: "Dense vector retrieval · MMR reranking · cited responses",
-    github: "https://github.com/RASHEEDSHAIK25",
+    github: "https://github.com/RASHEEDSHAIK25/Resume-screening-and-Ranking-System",
     featured: true,
     roles: ["data-science", "ai-ml"],
   },
