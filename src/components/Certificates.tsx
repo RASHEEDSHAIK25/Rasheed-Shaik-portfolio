@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import { certificates } from "@/data/portfolio";
 import type { Certificate, CertificateCategory } from "@/types/portfolio";
+import { useAccent } from "@/hooks/useAccent";
 import { ScrollReveal } from "./effects/ScrollReveal";
 import { SectionHeading } from "./SectionHeading";
 import { ViewMore } from "./ViewMore";
@@ -18,34 +19,26 @@ const categories: { id: CertificateCategory | "all"; label: string }[] = [
   { id: "simulation", label: "Simulations" },
 ];
 
-const categoryStyle: Record<
-  CertificateCategory,
-  { badge: string; border: string }
-> = {
-  award: { badge: "🏆", border: "hover:border-amber-500/40" },
-  cloud: { badge: "☁️", border: "hover:border-cyan-500/40" },
-  analytics: { badge: "📊", border: "hover:border-violet-500/40" },
-  hackathon: { badge: "⚡", border: "hover:border-fuchsia-500/40" },
-  simulation: { badge: "💼", border: "hover:border-emerald-500/40" },
+const categoryLabel: Record<CertificateCategory, string> = {
+  award: "Award",
+  cloud: "Cloud",
+  analytics: "Analytics",
+  hackathon: "Hackathon",
+  simulation: "Simulation",
 };
 
 function CertCard({ cert }: { cert: Certificate }) {
-  const style = categoryStyle[cert.category];
   return (
-    <article
-      className={`group flex h-full flex-col rounded-2xl border border-white/8 bg-[#1a2234] p-6 transition duration-300 ${style.border}`}
-    >
+    <article className="flex h-full flex-col rounded-xl border border-white/8 bg-[#1a2234] p-6 transition-colors hover:border-white/15">
       <div className="flex items-start justify-between gap-3">
-        <span className="text-2xl" aria-hidden>
-          {style.badge}
+        <span className="font-mono text-xs text-slate-500">
+          {categoryLabel[cert.category]}
         </span>
         <span className="font-mono text-xs text-slate-500">{cert.date}</span>
       </div>
-      <h3 className="mt-3 font-semibold text-white group-hover:text-cyan-300">
-        {cert.name}
-      </h3>
-      <p className="mt-1 text-sm text-violet-400">{cert.issuer}</p>
-      <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-400">
+      <h3 className="mt-3 font-medium text-white">{cert.name}</h3>
+      <p className="mt-1 text-sm text-slate-400">{cert.issuer}</p>
+      <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-500">
         {cert.detail}
       </p>
       {cert.verifyUrl && (
@@ -53,7 +46,7 @@ function CertCard({ cert }: { cert: Certificate }) {
           href={cert.verifyUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-cyan-400 hover:gap-2"
+          className="mt-4 inline-flex items-center gap-1 text-sm text-slate-400 transition-colors hover:text-slate-200"
         >
           Verify credential →
         </a>
@@ -63,6 +56,7 @@ function CertCard({ cert }: { cert: Certificate }) {
 }
 
 export function Certificates() {
+  const accent = useAccent();
   const [filter, setFilter] = useState<CertificateCategory | "all">("all");
 
   const filtered = useMemo(
@@ -92,10 +86,10 @@ export function Certificates() {
                 key={cat.id}
                 type="button"
                 onClick={() => setFilter(cat.id)}
-                className={`rounded-full px-4 py-1.5 text-sm transition ${
+                className={`rounded-md px-4 py-1.5 text-sm transition-colors ${
                   filter === cat.id
-                    ? "bg-cyan-500/20 text-cyan-300"
-                    : "border border-white/10 text-slate-500 hover:text-white"
+                    ? `${accent.bg} ${accent.text}`
+                    : "border border-white/8 text-slate-500 hover:border-white/15 hover:text-slate-200"
                 }`}
               >
                 {cat.label}

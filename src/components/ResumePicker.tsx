@@ -17,13 +17,13 @@ export function ResumePicker({ variant = "dropdown" }: { variant?: "dropdown" | 
               key={r.id}
               type="button"
               onClick={() => setActiveResumeId(r.id)}
-              className={`rounded-2xl border p-4 text-left transition-all duration-300 ${
+              className={`rounded-xl border p-4 text-left transition-colors ${
                 active
-                  ? `${accent.border} ${accent.bg} scale-[1.02]`
+                  ? `${accent.border} ${accent.bg}`
                   : "border-white/10 hover:border-white/20"
               }`}
             >
-              <p className={`font-semibold ${active ? accent.text : "text-white"}`}>
+              <p className={`font-medium ${active ? accent.text : "text-white"}`}>
                 {r.label}
               </p>
               <p className="mt-1 text-xs text-slate-500">{r.description}</p>
@@ -53,7 +53,7 @@ export function ResumePicker({ variant = "dropdown" }: { variant?: "dropdown" | 
         id="resume-select"
         value={activeResumeId}
         onChange={(e) => setActiveResumeId(e.target.value)}
-        className="rounded-xl border border-white/15 bg-[#1a2234] px-4 py-2 text-sm text-white outline-none focus:border-cyan-500/50"
+        className="rounded-lg border border-white/10 bg-[#1a2234] px-4 py-2 text-sm text-white outline-none focus:border-white/20"
       >
         {resumes.map((r) => (
           <option key={r.id} value={r.id}>
@@ -64,7 +64,7 @@ export function ResumePicker({ variant = "dropdown" }: { variant?: "dropdown" | 
       <a
         href={activeResume.path}
         download
-        className={`rounded-full bg-gradient-to-r ${accent.gradient} px-5 py-2 text-sm font-semibold text-[#0a0e17] transition hover:opacity-90`}
+        className={`rounded-md ${accent.btn} px-5 py-2 text-sm font-medium text-[#0a0e17] transition-colors`}
       >
         Download
       </a>

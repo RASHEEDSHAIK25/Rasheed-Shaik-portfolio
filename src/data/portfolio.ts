@@ -35,7 +35,6 @@ export const techFocusAreas = [
       "Dense embeddings, FAISS IndexFlatIP, MMR reranking & grounded Q&A over enterprise docs.",
     status: "building" as const,
     progress: 92,
-    icon: "🔍",
   },
   {
     id: "deep-learning",
@@ -44,7 +43,6 @@ export const techFocusAreas = [
       "CNNs, transfer learning (VGG16/ResNet), YOLOv8 real-time person tracking & MediaPipe pose.",
     status: "building" as const,
     progress: 88,
-    icon: "🧠",
   },
   {
     id: "mlops",
@@ -53,7 +51,6 @@ export const techFocusAreas = [
       "XGBoost recall optimization (85.8%), threshold tuning, ROI simulation & Streamlit apps.",
     status: "building" as const,
     progress: 85,
-    icon: "🚀",
   },
   {
     id: "llm",
@@ -62,7 +59,6 @@ export const techFocusAreas = [
       "Multi-provider LLM integrations (Gemini, Claude, OpenAI), prompt design, and production FastAPI/Streamlit systems.",
     status: "building" as const,
     progress: 82,
-    icon: "✨",
   },
   {
     id: "agentic",
@@ -71,7 +67,6 @@ export const techFocusAreas = [
       "Multi-step agents, tool use, Telegram/FastAPI workflows — GDG award-winning project experience.",
     status: "building" as const,
     progress: 75,
-    icon: "🤖",
   },
   {
     id: "databricks",
@@ -80,7 +75,6 @@ export const techFocusAreas = [
       "Lakehouse, PySpark, and MLflow — actively studying for scalable big data ML workflows.",
     status: "learning" as const,
     progress: 42,
-    icon: "🧱",
   },
 ];
 

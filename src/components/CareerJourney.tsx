@@ -2,12 +2,14 @@
 
 import { careerJourney } from "@/data/portfolio";
 import { usePortfolio } from "@/context/PortfolioContext";
+import { useAccent } from "@/hooks/useAccent";
 import { ScrollReveal } from "./effects/ScrollReveal";
 import { SectionHeading } from "./SectionHeading";
 import { ViewMore } from "./ViewMore";
 
 export function CareerJourney() {
   const { roleId } = usePortfolio();
+  const accent = useAccent();
   const activeIndex =
     roleId === "data-analyst" ? 2 : roleId === "data-science" ? 3 : 4;
 
@@ -24,7 +26,7 @@ export function CareerJourney() {
         </ScrollReveal>
 
         <div className="relative mt-4">
-          <div className="absolute left-4 top-0 hidden h-full w-0.5 bg-gradient-to-b from-cyan-500 via-violet-500 to-amber-400 md:left-1/2 md:block md:-translate-x-1/2" />
+          <div className="absolute left-4 top-0 hidden h-full w-px bg-white/8 md:left-1/2 md:block md:-translate-x-1/2" />
 
           <ViewMore total={careerJourney.length} initial={4} resetKey={roleId}>
             {(visible) => (
@@ -41,31 +43,31 @@ export function CareerJourney() {
                   >
                     <div className="md:w-1/2" />
                     <div
-                      className={`absolute left-4 z-10 flex h-8 w-8 items-center justify-center rounded-full border-2 md:left-1/2 md:-translate-x-1/2 ${
+                      className={`absolute left-4 z-10 flex h-7 w-7 items-center justify-center rounded-full border md:left-1/2 md:-translate-x-1/2 ${
                         isCurrent
-                          ? "border-amber-400 bg-amber-400/20 shadow-lg shadow-amber-400/40 animate-pulse"
+                          ? `${accent.border} ${accent.bg}`
                           : active
-                            ? "border-cyan-400 bg-cyan-500/20"
-                            : "border-white/20 bg-[#1a2234]"
+                            ? "border-white/20 bg-white/5"
+                            : "border-white/10 bg-[#1a2234]"
                       }`}
                     >
-                      <span className="h-2 w-2 rounded-full bg-current" />
+                      <span className={`h-1.5 w-1.5 rounded-full ${isCurrent ? accent.dot : active ? "bg-slate-500" : "bg-slate-700"}`} />
                     </div>
                     <article
-                      className={`ml-14 rounded-2xl border p-6 transition-all duration-500 md:ml-0 md:w-1/2 ${
+                      className={`ml-14 rounded-xl border p-6 transition-colors md:ml-0 md:w-1/2 ${
                         isCurrent
-                          ? "border-amber-500/40 bg-amber-500/10 shadow-lg shadow-amber-500/10"
+                          ? `${accent.border} ${accent.bg}`
                           : active
-                            ? "border-cyan-500/25 bg-cyan-500/5"
-                            : "border-white/8 bg-[#1a2234]/50 opacity-60"
+                            ? "border-white/8 bg-[#1a2234]"
+                            : "border-white/5 bg-[#1a2234]/40 opacity-50"
                       }`}
                     >
-                      <span className="font-mono text-sm text-cyan-400">{step.year}</span>
-                      <h3 className="mt-1 text-lg font-bold text-white">{step.title}</h3>
+                      <span className={`font-mono text-xs ${accent.text}`}>{step.year}</span>
+                      <h3 className="mt-1 text-base font-medium text-white">{step.title}</h3>
                       <p className="mt-2 text-sm text-slate-400">{step.detail}</p>
                       {isCurrent && (
-                        <p className="mt-3 font-mono text-xs text-amber-300">
-                          ● You are here (selected role)
+                        <p className={`mt-3 font-mono text-xs ${accent.text}`}>
+                          ● Selected role
                         </p>
                       )}
                     </article>

@@ -3,24 +3,24 @@ import { usePortfolio } from "@/context/PortfolioContext";
 const accentMap = {
   cyan: {
     text: "text-cyan-400",
-    bg: "bg-cyan-500/15",
-    border: "border-cyan-500/30",
-    gradient: "from-cyan-500 to-violet-600",
-    glow: "bg-cyan-500/20",
+    bg: "bg-cyan-500/10",
+    border: "border-cyan-500/20",
+    btn: "bg-cyan-500 hover:bg-cyan-400",
+    dot: "bg-cyan-400",
   },
   violet: {
     text: "text-violet-400",
-    bg: "bg-violet-500/15",
-    border: "border-violet-500/30",
-    gradient: "from-violet-500 to-fuchsia-600",
-    glow: "bg-violet-500/20",
+    bg: "bg-violet-500/10",
+    border: "border-violet-500/20",
+    btn: "bg-violet-500 hover:bg-violet-400",
+    dot: "bg-violet-400",
   },
   amber: {
     text: "text-amber-400",
-    bg: "bg-amber-500/15",
-    border: "border-amber-500/30",
-    gradient: "from-amber-500 to-orange-600",
-    glow: "bg-amber-500/20",
+    bg: "bg-amber-500/10",
+    border: "border-amber-500/20",
+    btn: "bg-amber-400 hover:bg-amber-300",
+    dot: "bg-amber-400",
   },
 };
 

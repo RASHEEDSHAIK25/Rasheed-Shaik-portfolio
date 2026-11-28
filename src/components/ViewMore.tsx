@@ -13,7 +13,6 @@ export function ViewMore({
   initial?: number;
   children: (visibleCount: number) => ReactNode;
   className?: string;
-  /** Change this to collapse again (e.g. filter tab) */
   resetKey?: string | number;
 }) {
   const [expanded, setExpanded] = useState(false);
@@ -35,7 +34,7 @@ export function ViewMore({
         <button
           type="button"
           onClick={() => setExpanded((e) => !e)}
-          className="rounded-full border border-white/15 bg-white/5 px-6 py-2.5 text-sm font-medium text-slate-300 transition hover:border-cyan-500/40 hover:bg-cyan-500/10 hover:text-cyan-300"
+          className="rounded-md border border-white/10 px-6 py-2.5 text-sm text-slate-400 transition-colors hover:border-white/20 hover:text-slate-200"
         >
           {expanded
             ? "Show less ↑"

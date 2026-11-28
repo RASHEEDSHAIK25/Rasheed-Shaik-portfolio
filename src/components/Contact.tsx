@@ -24,9 +24,9 @@ export function Contact() {
 
         <ScrollReveal delay={80}>
           <div
-            className={`card-shine rounded-3xl border bg-gradient-to-br from-[#1a2234] to-[#111827] p-10 text-center sm:p-14 ${accent.border}`}
+            className={`rounded-2xl border bg-[#1a2234] p-10 text-center sm:p-14 ${accent.border}`}
           >
-            <p className="text-2xl font-bold text-white sm:text-3xl">
+            <p className="text-2xl font-semibold text-white sm:text-3xl">
               Hiring for{" "}
               <span className={accent.text}>{role.label}</span>?
             </p>
@@ -42,13 +42,13 @@ export function Contact() {
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
               <a
                 href={`mailto:${profile.email}`}
-                className={`rounded-full bg-gradient-to-r ${accent.gradient} px-8 py-3.5 text-sm font-semibold text-[#0a0e17]`}
+                className={`rounded-md ${accent.btn} px-8 py-3 text-sm font-medium text-[#0a0e17] transition-colors`}
               >
                 {profile.email}
               </a>
               <a
                 href={`tel:${profile.phone.replace(/\s/g, "")}`}
-                className="rounded-full border border-white/15 px-8 py-3.5 text-sm text-white hover:bg-white/5"
+                className="rounded-md border border-white/15 px-8 py-3 text-sm text-slate-300 transition-colors hover:border-white/30 hover:text-white"
               >
                 {profile.phone}
               </a>
@@ -59,16 +59,16 @@ export function Contact() {
                 href={profile.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-violet-400 hover:underline"
+                className="text-slate-400 transition-colors hover:text-slate-200"
               >
                 GitHub
               </a>
-              <span className="text-slate-600">·</span>
+              <span className="text-slate-700">·</span>
               <a
                 href={profile.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-violet-400 hover:underline"
+                className="text-slate-400 transition-colors hover:text-slate-200"
               >
                 LinkedIn
               </a>

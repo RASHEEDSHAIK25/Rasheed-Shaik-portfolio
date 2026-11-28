@@ -6,9 +6,8 @@
   --color-ink: #0a0e17;
   --color-surface: #111827;
   --color-card: #1a2234;
-  --color-muted: #94a3b8;
+  --color-muted: #64748b;
   --color-accent: #22d3ee;
-  --color-accent-2: #a78bfa;
   --color-warm: #fbbf24;
 }
 
@@ -18,23 +17,11 @@ html {
 
 body {
   background: var(--color-ink);
-  color: #e2e8f0;
+  color: #cbd5e1;
   font-family: var(--font-sans);
 }
 
 ::selection {
-  background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  background: color-mix(in srgb, var(--color-accent) 25%, transparent);
   color: #fff;
-}
-
-.grid-bg {
-  background-image:
-    linear-gradient(rgba(34, 211, 238, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(34, 211, 238, 0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
-
-.glow-orb {
-  filter: blur(80px);
-  pointer-events: none;
 }

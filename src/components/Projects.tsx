@@ -37,7 +37,7 @@ export function Projects() {
 
         <ViewMore total={ordered.length} initial={INITIAL_COUNT} resetKey={role.id}>
           {(visible) => (
-            <div className="grid gap-6 md:grid-cols-2">
+            <div className="grid gap-5 md:grid-cols-2">
               {ordered.slice(0, visible).map((project, i) => (
                 <ScrollReveal key={project.slug} delay={i * 50}>
                   <ProjectCard
@@ -63,17 +63,17 @@ function ProjectCard({
 }) {
   return (
     <article
-      className={`group flex h-full flex-col rounded-2xl border border-white/8 bg-[#1a2234] p-6 transition duration-300 hover:border-cyan-500/40 hover:shadow-lg hover:shadow-cyan-500/10 hover:-translate-y-1 ${
+      className={`group flex h-full flex-col rounded-xl border border-white/8 bg-[#1a2234] p-6 transition-colors hover:border-white/15 ${
         large ? "md:p-8" : ""
       }`}
     >
       <div className="flex items-start justify-between gap-3">
         <h3
-          className={`font-bold text-white group-hover:text-cyan-300 ${large ? "text-xl" : "text-base"}`}
+          className={`font-semibold text-white ${large ? "text-xl" : "text-base"}`}
         >
           {project.title}
         </h3>
-        <span className="shrink-0 rounded-full bg-amber-400/15 px-2.5 py-1 font-mono text-xs text-amber-300">
+        <span className="shrink-0 font-mono text-xs text-slate-500">
           {project.metrics}
         </span>
       </div>
@@ -82,10 +82,10 @@ function ProjectCard({
         {project.description}
       </p>
 
-      <ul className="mt-4 flex flex-wrap gap-2">
+      <ul className="mt-4 flex flex-wrap gap-3">
         {project.tech.map((t) => (
-          <li key={t} className="font-mono text-xs text-violet-300/90">
-            #{t}
+          <li key={t} className="font-mono text-xs text-slate-500">
+            {t}
           </li>
         ))}
       </ul>
@@ -94,7 +94,7 @@ function ProjectCard({
         href={project.github}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-5 inline-flex items-center gap-1 text-sm font-medium text-cyan-400 transition hover:gap-2"
+        className="mt-5 inline-flex items-center gap-1 text-sm text-slate-400 transition-colors hover:text-slate-200"
       >
         View on GitHub →
       </a>

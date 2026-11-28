@@ -92,7 +92,7 @@ export interface TechFocus {
   description: string;
   status: TechFocusStatus;
   progress: number;
-  icon: string;
+  icon?: string;
 }
 
 export interface AiTool {

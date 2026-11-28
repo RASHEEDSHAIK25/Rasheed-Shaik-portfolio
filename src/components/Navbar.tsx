@@ -12,13 +12,13 @@ export function Navbar() {
   const accent = useAccent();
 
   return (
-    <header className="fixed top-0 z-50 w-full border-b border-white/5 bg-[#0a0e17]/85 backdrop-blur-xl">
+    <header className="fixed top-0 z-50 w-full border-b border-white/5 bg-[#0a0e17]/90 backdrop-blur-xl">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
         <a
           href="#"
-          className={`font-mono text-sm font-semibold tracking-tight ${accent.text}`}
+          className={`font-mono text-sm font-medium ${accent.text}`}
         >
-          SRB<span className="text-white">.</span>dev
+          SRB<span className="text-slate-500">.</span>dev
         </a>
 
         <ul className="hidden items-center gap-6 lg:flex">
@@ -26,7 +26,7 @@ export function Navbar() {
             <li key={link.href}>
               <a
                 href={link.href}
-                className="text-sm text-slate-400 transition hover:text-cyan-400"
+                className="text-sm text-slate-400 transition-colors hover:text-slate-200"
               >
                 {link.label}
               </a>
@@ -39,7 +39,7 @@ export function Navbar() {
           <a
             href={activeResume.path}
             download
-            className={`rounded-full bg-gradient-to-r ${accent.gradient} px-4 py-2 text-sm font-medium text-[#0a0e17] transition hover:opacity-90`}
+            className={`rounded-md ${accent.btn} px-4 py-1.5 text-sm font-medium text-[#0a0e17] transition-colors`}
           >
             Resume
           </a>
@@ -47,7 +47,7 @@ export function Navbar() {
 
         <button
           type="button"
-          className="lg:hidden text-slate-300"
+          className="lg:hidden text-slate-400 hover:text-slate-200 transition-colors"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
@@ -65,7 +65,7 @@ export function Navbar() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="text-slate-300"
+                  className="text-sm text-slate-300 hover:text-white transition-colors"
                   onClick={() => setOpen(false)}
                 >
                   {link.label}
@@ -76,7 +76,7 @@ export function Navbar() {
               <a
                 href={activeResume.path}
                 download
-                className={`inline-block rounded-full bg-gradient-to-r ${accent.gradient} px-4 py-2 text-sm font-medium text-[#0a0e17]`}
+                className={`inline-block rounded-md ${accent.btn} px-4 py-2 text-sm font-medium text-[#0a0e17] transition-colors`}
               >
                 Download Resume
               </a>

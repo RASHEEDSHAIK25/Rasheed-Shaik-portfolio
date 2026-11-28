@@ -33,9 +33,9 @@ export function TypingText({ texts, speed = 55 }: { texts: string[]; speed?: num
   }, [charIndex, deleting, textIndex, texts, speed]);
 
   return (
-    <span className="font-mono text-cyan-300">
+    <span className="font-mono text-slate-400">
       {display}
-      <span className="animate-pulse text-cyan-400">|</span>
+      <span className="text-slate-600">|</span>
     </span>
   );
 }
