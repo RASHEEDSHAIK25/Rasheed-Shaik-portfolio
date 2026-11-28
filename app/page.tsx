@@ -1,11 +1,10 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
-import { CareerJourney } from "@/components/CareerJourney";
-import { About } from "@/components/About";
-import { TechLearning } from "@/components/TechLearning";
+import { Projects } from "@/components/Projects";
 import { Skills } from "@/components/Skills";
 import { Experience } from "@/components/Experience";
-import { Projects } from "@/components/Projects";
+import { DataEngineering } from "@/components/DataEngineering";
+import { Education } from "@/components/Education";
 import { Certificates } from "@/components/Certificates";
 import { LinkedInHighlights } from "@/components/LinkedInHighlights";
 import { Contact } from "@/components/Contact";
@@ -17,12 +16,11 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <CareerJourney />
-        <About />
-        <TechLearning />
+        <Projects />
         <Skills />
         <Experience />
-        <Projects />
+        <DataEngineering />
+        <Education />
         <Certificates />
         <LinkedInHighlights />
         <Contact />

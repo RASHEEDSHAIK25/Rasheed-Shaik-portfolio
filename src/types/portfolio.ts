@@ -34,6 +34,8 @@ export interface Project {
   slug: string;
   title: string;
   description: string;
+  problem?: string;
+  solution?: string;
   tech: string[];
   metrics: string;
   github: string;
@@ -108,6 +110,21 @@ export interface LinkedInHighlight {
   type: LinkedInHighlightType;
   linkedinUrl: string;
   tags: string[];
+}
+
+export interface SkillGroup {
+  label: string;
+  skills: string[];
+  isLearning?: boolean;
+}
+
+export type DETopicStatus = "demonstrated" | "studying" | "planned";
+
+export interface DETopic {
+  id: string;
+  name: string;
+  description: string;
+  status: DETopicStatus;
 }
 
 export const STORAGE_KEY = "rasheed-portfolio-v2";

@@ -3,28 +3,40 @@ import { Providers } from "@/components/Providers";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Shaik Rasheed Baba | Data Scientist & AI/ML Engineer",
+  title: "Shaik Rasheed Baba | Data Science & AI/ML Engineer",
   description:
-    "Portfolio of Shaik Rasheed Baba — Recent Data Science Graduate, Entry-Level Data Analyst, and Junior AI/ML Engineer.",
+    "Portfolio of Shaik Rasheed Baba — B.E. Data Science graduate building RAG pipelines, ML models, and edge computer vision. Open to entry-level Data Science, AI/ML, and Data Analytics roles in Hyderabad.",
   keywords: [
     "Data Science",
     "Machine Learning",
-    "Data Analyst",
+    "AI Engineer",
+    "Generative AI",
+    "RAG",
+    "FAISS",
     "Python",
+    "Data Analyst",
     "Power BI",
     "Streamlit",
-    "RAG",
     "Computer Vision",
+    "YOLOv8",
+    "Hyderabad",
+    "Entry Level",
     "Fresher",
     "Recent Graduate",
-    "Hyderabad",
   ],
   authors: [{ name: "Shaik Rasheed Baba" }],
   openGraph: {
-    title: "Shaik Rasheed Baba | Portfolio",
+    title: "Shaik Rasheed Baba | Data Science & AI/ML Portfolio",
     description:
-      "Recent Data Science Graduate · Entry-Level Data Analyst · Junior AI/ML Engineer. Immediate joiner.",
+      "B.E. Data Science graduate · RAG pipelines · 85.8% recall XGBoost · Edge AI vision · Open to work in Hyderabad.",
     type: "website",
+    url: "https://rasheed-shaik-portfolio.vercel.app",
+  },
+  twitter: {
+    card: "summary",
+    title: "Shaik Rasheed Baba | Data Science & AI/ML Portfolio",
+    description:
+      "B.E. Data Science graduate building AI systems — RAG, ML pipelines, edge vision. Open to work.",
   },
 };
 
